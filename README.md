@@ -31,6 +31,7 @@ A curated list of awesome machine learning resources for plasma physics, tokamak
 - [vmecpp](https://github.com/proximafusion/vmecpp) - C++ implementation of the VMEC stellarator equilibrium code
 - [DESC](https://github.com/PlasmaControl/DESC) - Stellarator equilibrium and optimization suite using pseudo-spectral methods and automatic differentiation
 - [ESSOS](https://github.com/uwplasma/ESSOS) - JAX-based e-stellarator simulation and optimization suite for stellarator coils, plasma boundaries, and magnetic-field equilibria
+- [VMEX](https://github.com/uwplasma/vmex) - Differentiable 3D MHD equilibrium solver and optimizer for stellarators, tokamaks, and mirrors in JAX, VMEC2000-compatible with implicit-function-theorem derivatives for single-stage boundary and coil optimization ([docs](https://vmex.readthedocs.io/), [PyPI](https://pypi.org/project/vmex/))
 - [PLEQUE](https://github.com/kripnerl/pleque) - Python module for interactive visualization and manipulation of tokamak plasma equilibria, compatible with OMAS (MIT)
 
 #### Transport & Turbulence
@@ -49,6 +50,8 @@ A curated list of awesome machine learning resources for plasma physics, tokamak
 - [TokaMind](https://github.com/UKAEA-IBM-STFC-Fusion-FMs/tokamind) - Multi-modal transformer foundation model for tokamak plasma dynamics, pretrained on MAST heterogeneous diagnostics with pretrained weights on HuggingFace ([paper](https://arxiv.org/abs/2602.15084), [model](https://huggingface.co/UKAEA-IBM-STFC/tokamind-base-v2))
 - [TurbulentTransport.jl](https://github.com/ProjectTorreyPines/TurbulentTransport.jl) - Julia package running tokamak turbulent-transport models (TGLF, TJLF, QLGYRO) and fast neural-network surrogates (TGLF-NN, GKNN, QLNN, FINN, ModeID-NN) from IMAS data, plugging into FUSE
 - [EPEDNN.jl](https://github.com/ProjectTorreyPines/EPEDNN.jl) - Julia wrapper for the EPEDNN neural-network pedestal pressure-height model, integrated with the FUSE ecosystem
+- [NEOPAX](https://github.com/uwplasma/NEOPAX) - Differentiable neoclassical transport package in JAX for stellarators and tokamaks, enabling gradient-based optimization of neoclassical transport alongside the VMEX equilibrium ecosystem
+- [alfvex](https://github.com/uwplasma/alfvex) - Differentiable JAX code for shear-Alfvén eigenmodes, the Alfvén continuum, and perturbative fast-ion drive in stellarators, with first-order derivatives through VMEX to the plasma boundary
 - [ReMKiT1D](https://github.com/ukaea/ReMKiT1D) - UKAEA framework for 1D multi-fluid and kinetic scrape-off-layer transport simulations with collisional-radiative modelling and a Python interface ([paper](https://www.sciencedirect.com/science/article/pii/S0010465524001188))
 
 #### Diagnostics & Atomic Physics
@@ -72,6 +75,7 @@ A curated list of awesome machine learning resources for plasma physics, tokamak
 - [bluemira](https://github.com/Fusion-Power-Plant-Framework/bluemira) - Integrated inter-disciplinary design tool for future fusion reactors with modules for plasma physics, engineering, and optimization (LGPL-2.1)
 - [PROCESS](https://github.com/ukaea/PROCESS) - UKAEA fusion power plant systems code for self-consistent parameter calculation and optimization (MIT)
 - [FORGE](https://github.com/FORGExhaust/FORGE) - Python tool for optimising tokamak divertor magnetic geometries via simulated annealing (LGPL-3.0)
+- [pancake-coil-opt](https://github.com/PlasmaControl/pancake-coil-opt) - GPU-accelerated, differentiable shape optimization of high-temperature superconducting pancake-coil magnets in JAX, with self-consistent operating current from the critical-current surface and constrained multi-objective optimization (PlasmaControl)
 - [OpenPOPCON](https://github.com/hansec/OpenPOPCON) - Open source Plasma Operating CONtour analysis tool for tokamak performance prediction and optimization
 - [CFS-POPCON](https://github.com/cfs-energy/cfspopcon) - Plasma Operating CONtour analysis tool for tokamak performance prediction and optimization
 - [Travis Code](https://www.ipp.mpg.de/1060709/travis) - IPP Max Planck Institute plasma physics code
@@ -112,6 +116,7 @@ Papers with publicly available code implementations:
 - **Physics-informed deep learning model for line-integral diagnostics across fusion devices** - *Wang et al. (2025)* - [Paper](https://doi.org/10.1088/1741-4326/ade0ce) | [Code](https://github.com/calledice/onion) - Neural network model for cross-device line-integral diagnostics with physics constraints
 - **Experimental validation of a fast control-oriented, physics-informed surrogate model for plasma equilibrium reconstruction in the TCV tokamak** - *Grandin et al. (2026)* - [Paper](https://arxiv.org/abs/2606.09487) | [Code](https://github.com/matgrand/liuqe-nn) - Physics-informed LIUQE surrogate deployed on TCV for sub-100 microsecond inference and 10 kHz shape control
 - **TokaMind: A Multi-Modal Transformer Foundation Model for Tokamak Plasma Dynamics** - *Boschi et al. (2026)* - [Paper](https://arxiv.org/abs/2602.15084) | [Code](https://github.com/UKAEA-IBM-STFC-Fusion-FMs/tokamind) | [Model](https://huggingface.co/UKAEA-IBM-STFC/tokamind-base-v2) - First open-source foundation model for tokamak plasma dynamics, pretrained on MAST heterogeneous diagnostics
+- **CHORD: Learning Latent Spaces for Constrained Stellarator Design** - *Cadena & Merlo (2026)* - [Paper](https://arxiv.org/abs/2611.31486) | [Code](https://github.com/proximafusion/chord) - Conditional variational autoencoder that penalizes predicted constraint violations along decoded latent interpolants, paired with self-consistent inference for feasible stellarator design interpolation (Proxima Fusion)
 
 ## Research Papers
 
