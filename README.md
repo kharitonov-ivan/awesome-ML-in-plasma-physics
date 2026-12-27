@@ -35,6 +35,7 @@ A curated list of awesome machine learning resources for plasma physics, tokamak
 
 #### Transport & Turbulence
 
+- [SOLPS-ITER](https://github.com/iterorganization/SOLPS-ITER) - ITER simulation suite for plasma transport in the scrape-off layer and divertor
 - [TORAX](https://github.com/google-deepmind/torax) - Differentiable tokamak core transport simulator in JAX with ML-surrogate integration (QLKNN neural networks), trajectory optimization, and real-time capable compilation
 - [RAPTOR](https://crppwww.epfl.ch/~sauter/raptor/) - RApid Plasma Transport simulatOR for tokamaks
 - [TGLF](https://gafusion.github.io/doc/tglf.html) - Trapped Gyro-Landau Fluid model for tokamak transport
@@ -62,6 +63,8 @@ A curated list of awesome machine learning resources for plasma physics, tokamak
 
 #### Integrated Frameworks & Design Tools
 
+- [tearing-physics-suite](https://github.com/MIT-PSFC/tearing-physics-suite) - MIT PSFC scripts for nonlinear tearing mode analysis across large tokamak datasets
+- [IMAS-Python](https://github.com/iterorganization/IMAS-Python) - Python library for reading and manipulating fusion data in IMAS Interface Data Structures
 - [FRNN (Fusion Recurrent Neural Network)](https://github.com/PPPLDeepLearning/plasma-python) - Deep learning package for tokamak disruption prediction using recurrent neural networks with stateful LSTM training, multi-machine capabilities, and TensorBoard integration (PPPL)
 - [disruption-py](https://github.com/MIT-PSFC/disruption-py) - Physics-based scientific framework for disruption analysis with AI/ML applications supporting multi-tokamak analysis (C-Mod, DIII-D compatibility) (MIT PSFC)
 - [FUSE.jl](https://github.com/ProjectTorreyPines/FUSE.jl) - Fusion Simulation Engine in Julia
@@ -81,6 +84,7 @@ A curated list of awesome machine learning resources for plasma physics, tokamak
 
 ### Data Platforms, Datasets & Benchmarks
 
+- [SimDB](https://github.com/iterorganization/SimDB) - ITER tool for cataloguing, validating and sharing simulation outputs in IMAS workflows
 - [TokSearch](https://ga-fdp.github.io/toksearch) - Search engine for fusion experimental data ([paper](https://www.sciencedirect.com/science/article/abs/pii/S0920379618301042))
 - [DisruptionBench](https://github.com/MIT-PSFC/disruption-benchmark) - First standardized benchmark for tokamak disruption prediction across DIII-D, EAST, and Alcator C-Mod with ~30,000 discharges focusing on model generalizability
 - [ConStellaration](https://github.com/proximafusion/constellaration) - Proxima Fusion dataset of QI-like stellarator boundaries, ideal-MHD equilibria, and optimization benchmarks ([paper](https://arxiv.org/abs/2506.19583), [dataset](https://huggingface.co/datasets/proxima-fusion/constellaration))
@@ -109,6 +113,7 @@ A curated list of awesome machine learning resources for plasma physics, tokamak
 
 Papers with publicly available code implementations:
 
+- **A simple, accurate model for detachment access** - *Body, Kallenbach and Eich (2025)* - [Paper](https://arxiv.org/abs/2504.05486) | [Code](https://github.com/cfs-energy/extended-lengyel) - Python implementation of the extended Lengyel model for predicting divertor detachment
 - **Physics-informed deep learning model for line-integral diagnostics across fusion devices** - *Wang et al. (2025)* - [Paper](https://doi.org/10.1088/1741-4326/ade0ce) | [Code](https://github.com/calledice/onion) - Neural network model for cross-device line-integral diagnostics with physics constraints
 - **Experimental validation of a fast control-oriented, physics-informed surrogate model for plasma equilibrium reconstruction in the TCV tokamak** - *Grandin et al. (2026)* - [Paper](https://arxiv.org/abs/2606.09487) | [Code](https://github.com/matgrand/liuqe-nn) - Physics-informed LIUQE surrogate deployed on TCV for sub-100 microsecond inference and 10 kHz shape control
 - **TokaMind: A Multi-Modal Transformer Foundation Model for Tokamak Plasma Dynamics** - *Boschi et al. (2026)* - [Paper](https://arxiv.org/abs/2602.15084) | [Code](https://github.com/UKAEA-IBM-STFC-Fusion-FMs/tokamind) | [Model](https://huggingface.co/UKAEA-IBM-STFC/tokamind-base-v2) - First open-source foundation model for tokamak plasma dynamics, pretrained on MAST heterogeneous diagnostics
